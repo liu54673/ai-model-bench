@@ -1,0 +1,32 @@
+{
+  "name": "ai-model-bench",
+  "version": "1.0.0",
+  "description": "CLI toolkit for comparing AI model pricing and tracking API usage across providers",
+  "main": "src/index.js",
+  "bin": {
+    "ai-bench": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "compare": "node src/commands/compare.js",
+    "track": "node src/commands/track.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "pricing",
+    "cost-tracking",
+    "claude-code",
+    "token-usage",
+    "model-comparison",
+    "deepseek",
+    "mimo",
+    "openai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
